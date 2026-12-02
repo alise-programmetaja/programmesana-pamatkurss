@@ -8,8 +8,6 @@ vārds = input("Ievadi varoņa vārdu: ")
 spēks = int(input("Uzbrukuma spēks: "))
 veiksme = float(input("Veiksmes koeficients: "))
 
-
-rezultats = (spēks ** 2) * veiksme // 2
-
+rezultats = (spēks ** 2) * veiksme // 2 # Aprēķina varoņa kopējos punktus duelī
 
 print(f"{vārds} duelī iegūst: {rezultats:.1f} punktus!")
